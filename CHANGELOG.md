@@ -5,6 +5,11 @@ All notable changes to **Fontivo-Site** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.9] - 2026-12-23
+
+### Updated
+- Synchronized Desktop Application SSOT (`src/config/version.ts`, `public/api/manifest.json`, `public/llms.txt`, `public/llms-full.txt`, `package.json`) to **Fontivo v1.1.9** (`4,884,234` bytes / `4.66 MB`, verified SHA-256 checksum `4a81ad9823501b0ce2b41fc24a668506bc1bdd389052b94d1cce2478f55abf2b`) featuring Adobe Creative Cloud Windows Recent & width-parity matching (PR #2 by `@MohamedElashwah`) plus 1-click **Activate All in RAM**, **Install All Permanently**, and **Uninstall All from System** batch controls for Cloud Font Packs.
+
 ## [1.1.8] - 2026-11-27
 
 ### Updated
