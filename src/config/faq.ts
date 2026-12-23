@@ -68,9 +68,9 @@ export const faqItems: FAQItem[] = [
     question: "Do I need administrator rights to run Fontivo?",
     questionAr: "هل أحتاج لصلاحيات المدير (Administrator) لتشغيل التطبيق؟",
     answer:
-      "No admin rights are needed for normal browsing and instant font activation. Both the setup installer and portable ZIP run smoothly in standard user mode.",
+      "No admin rights are needed for normal browsing and instant font activation. The per-user Windows installer runs smoothly in standard user mode, and you can optionally set FONTIVO_DATA_DIR to store app data in a custom directory.",
     answerAr:
-      "لا تحتاج لأي صلاحيات مسؤول للتصفح أو تفعيل الخطوط. كل من المثبت والنسخة المحمولة يعملان بسلاسة في وضع المستخدم العادي.",
+      "لا تحتاج لأي صلاحيات مسؤول للتصفح أو تفعيل الخطوط. يعمل مثبت ويندوز بسلاسة في وضع المستخدم العادي، ويمكنك اختيارياً تعيين المتغير FONTIVO_DATA_DIR لحفظ بيانات التطبيق في أي مجلد مخصص.",
   },
   {
     id: "system-health-doctor",

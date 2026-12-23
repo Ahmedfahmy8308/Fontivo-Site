@@ -1,3 +1,5 @@
+import { FONTIVO_INSTALLER_SIZE_FORMATTED } from "./version";
+
 export interface FeatureSpec {
   label: string;
   value: string;
@@ -170,8 +172,7 @@ export const coreFeatures: Feature[] = [
     id: "font-packs-cdn",
     title: "Modular GitHub Font Packs (v1.0.3)",
     shortTitle: "Cloud Packs",
-    tagline:
-      "Keep the desktop app at 4.00 MB and download only the packs you want.",
+    tagline: `Keep the desktop app at ${FONTIVO_INSTALLER_SIZE_FORMATTED} and download only the packs you want.`,
     description:
       "Download any of the 15 SHA-256 verified ZIP packs hosted on GitHub Releases (864.01 MB total) directly inside the app with safe extraction and automatic indexing.",
     iconName: "CloudDownload",
@@ -190,8 +191,7 @@ export const coreFeatures: Feature[] = [
     deepDive: {
       problemStatement:
         "Bundling ~1.7 GB of uncompressed fonts inside an app installer wastes disk space and slows updates.",
-      architecturalSolution:
-        "Fontivo keeps the Windows installer at 4.00 MB and streams selected script packs on demand from GitHub Releases.",
+      architecturalSolution: `Fontivo keeps the Windows installer at ${FONTIVO_INSTALLER_SIZE_FORMATTED} and streams selected script packs on demand from GitHub Releases.`,
       workflow: [
         {
           step: 1,
@@ -202,13 +202,14 @@ export const coreFeatures: Feature[] = [
         {
           step: 2,
           phase: "Extract",
-          action: "Verify checksum and unpack safely to %APPDATA%\\Fontivo.",
+          action:
+            "Verify checksum and unpack safely to %LOCALAPPDATA%\\Fontivo.",
           outcome: "Fonts index cleanly into the desktop library.",
         },
       ],
       technicalSpecs: [
-        { label: "Setup Installer", value: "4.00 MB" },
-        { label: "Portable ZIP", value: "3.07 MB" },
+        { label: "Setup Installer", value: FONTIVO_INSTALLER_SIZE_FORMATTED },
+        { label: "Custom Data Path", value: "FONTIVO_DATA_DIR" },
         { label: "Hash Verification", value: "SHA-256 Enforced" },
       ],
       architectureDiagram: {

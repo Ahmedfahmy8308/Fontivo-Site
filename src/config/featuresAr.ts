@@ -1,4 +1,5 @@
 import { Feature } from "./features";
+import { FONTIVO_INSTALLER_SIZE_FORMATTED } from "./version";
 
 export const coreFeaturesAr: Feature[] = [
   {
@@ -127,7 +128,7 @@ export const coreFeaturesAr: Feature[] = [
     id: "font-packs-cdn",
     title: "حزم الخطوط على GitHub (v1.0.3)",
     shortTitle: "الحزم السحابية",
-    tagline: "تطبيق خفيف بحجم 4.00 MB مع تحميل الحزم التي تحتاجها فقط.",
+    tagline: `تطبيق خفيف بحجم ${FONTIVO_INSTALLER_SIZE_FORMATTED} مع تحميل الحزم التي تحتاجها فقط.`,
     description:
       "حمّل أيًا من الحزم الـ 15 الموثقة (بإجمالي 864.01 MB) مباشرة من الإصدار الوحيد الرسمي v1.0.3 على GitHub مع تحقق SHA-256 وفك ضغط آمن.",
     iconName: "CloudDownload",
@@ -146,8 +147,7 @@ export const coreFeaturesAr: Feature[] = [
     deepDive: {
       problemStatement:
         "دمج قرابة 1.7 GB من الخطوط داخل ملف التثبيت يجعل تنزيل البرنامج بطيئًا ويهدر المساحة.",
-      architecturalSolution:
-        "يفصل فونتيفو التطبيق التنفيذي (4.00 MB) عن حزم الخطوط المستضافة على GitHub Releases.",
+      architecturalSolution: `يفصل فونتيفو مثبت التطبيق (${FONTIVO_INSTALLER_SIZE_FORMATTED}) عن حزم الخطوط المستضافة على GitHub Releases.`,
       workflow: [
         {
           step: 1,
@@ -158,13 +158,13 @@ export const coreFeaturesAr: Feature[] = [
         {
           step: 2,
           phase: "الاستخراج",
-          action: "فحص البصمة الرقمية ثم فك الضغط في %APPDATA%\\Fontivo.",
+          action: "فحص البصمة الرقمية ثم فك الضغط في %LOCALAPPDATA%\\Fontivo.",
           outcome: "تُضاف الخطوط تلقائيًا لفهرس التطبيق.",
         },
       ],
       technicalSpecs: [
-        { label: "مثبت ويندوز", value: "4.00 MB" },
-        { label: "النسخة المحمولة", value: "3.07 MB" },
+        { label: "مثبت ويندوز", value: FONTIVO_INSTALLER_SIZE_FORMATTED },
+        { label: "مسار بيانات مخصص", value: "FONTIVO_DATA_DIR" },
         { label: "التحقق الأمني", value: "SHA-256 إلزامي" },
       ],
       architectureDiagram: {
