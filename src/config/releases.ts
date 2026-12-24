@@ -349,45 +349,64 @@ export const fontPackPackages: FontPackPackage[] = [
     descriptionAr:
       "20 خطًا تكميليًا (لاتيني 15، فارسي 4، عربي 1) لإتمام مكتبة الإصدار v1.0.3.",
   },
+  {
+    id: "pack-essential-016",
+    name: "Essential Pack 016 — Essential Designer 800",
+    nameAr: "الحزمة الأساسية 016 — حزمة المصمم الأساسية 800",
+    script: "Multilingual",
+    scripts: ["Arabic", "Latin", "Monospace"],
+    fontCount: 641,
+    familyCount: 139,
+    sizeBytes: 44268018,
+    uncompressedSizeBytes: 94631172,
+    sizeFormatted: "42.22 MB",
+    filename: "fontivo-essential-016.zip",
+    downloadUrl:
+      "https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/download/v1.0.4/fontivo-essential-016.zip",
+    sha256: "26a8cfb9ed7d604b7f114113d55e1e839b1360bb025e376d9d9f6d315dd230cd",
+    description:
+      "641 curated open-licensed Essential Designer fonts across 139 families for UI/UX, Branding, Motion, Arabic, and Monospace.",
+    descriptionAr:
+      "641 خطًا أساسيًا مفتوح المصدر عبر 139 عائلة لتصميم الواجهات والهويات البصرية والموشن جرافيك والخط العربي.",
+  },
 ];
 
 export const fontPacksSummary = {
-  totalFonts: 10939,
+  totalFonts: 11580,
   totalFamilies: 4430,
-  totalPacks: 15,
-  totalSizeFormatted: "864.01 MB",
-  uncompressedFormatted: "1,681.15 MB",
+  totalPacks: 16,
+  totalSizeFormatted: "906.23 MB",
+  uncompressedFormatted: "1,771.40 MB",
 };
 
 export const currentRelease: ReleaseInfo = {
   version: FONTIVO_VERSION,
   releaseDate: FONTIVO_RELEASE_DATE,
   tag: FONTIVO_VERSION_TAG,
-  title: `Fontivo ${FONTIVO_VERSION_TAG} — Native Desktop & 11K Font Library`,
+  title: `Fontivo ${FONTIVO_VERSION_TAG} — Native Desktop & 11.5K Font Library`,
   isLatest: true,
   notes: [
     "Fast, offline-first desktop font manager with ~38 MB memory footprint.",
     "Instant session-based font activation without cluttering your Windows fonts folder.",
-    "Synced with Fontivo-Fonts v1.0.3 (10,939 metadata-normalized fonts across 4,430 families).",
-    "Automatic Adobe CC font syncing and Brand Color Studio (.ASE export).",
+    "Synced with Fontivo-Fonts v1.0.4 (11,580 metadata-normalized fonts across 4,430 families in 16 packs).",
+    "Local Private .ZIP Font Pack Importer & single-ZIP Essential Designer 800 fast delivery.",
   ],
   changelogCategories: [
     {
       category: "Desktop App",
       items: [
-        "Essential Designer ~800 with 139/139 (100%) Google Fonts resolution, strict local-first recursive discovery across all managed Fontivo folders, 3-step live progress & post-install report, and clean Restore & Manage modal flow",
-        "Adobe Bridge System vs RAM-active badge purity (inRam flag ensures Windows system fonts like Gabriola never misreport as RAM-activated)",
-        "System Health Multi-GPU deduplication (dedicated multi-GPU strip + unclipped Engine/WebView2 RAM chips and explicit Shared VRAM labels)",
-        "Async Multi-Threaded 5 GB Smart PSD/PSB Adobe Bridge with O(1) pixel-skipping binary seeker, 2.5s save debounce, and native pure-Rust .lnk recent document resolution",
+        "Cloud Pack #16 (pack-essential-016) & Single-ZIP Fast Delivery for Essential Designer ~800 with local-first discovery and Google Fonts fallback",
+        "Local Private .ZIP Font Pack Importer with Zip-Slip & zip-bomb guards, SHA-256 deduplication, and Library Only or Windows Install modes",
+        "139/139 Essential Designer Google Fonts resolution, Adobe Bridge inRam badge purity, and Multi-GPU System Health telemetry",
         "Instant font activation, automatic Adobe CC font syncing, and .ASE palette export across Windows, macOS, and Linux",
       ],
     },
     {
-      category: "Fontivo-Fonts v1.0.3",
+      category: "Fontivo-Fonts v1.0.4",
       items: [
-        "10,939 verified unique fonts across 4,430 families (zero SHA-256 duplicates)",
+        "11,580 verified unique fonts across 4,430 families (zero SHA-256 duplicates)",
         "Clean English metadata filenames across Arabic, Latin, Persian, and Urdu scripts",
-        "15 deterministic ZIP packs (864.01 MB) hosted on GitHub Releases",
+        "16 deterministic ZIP packs (906.23 MB) hosted on GitHub Releases",
       ],
     },
   ],

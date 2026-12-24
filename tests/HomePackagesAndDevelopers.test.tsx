@@ -13,10 +13,10 @@ describe("FontPackageSection & DevelopersSection Components", () => {
       </LanguageProvider>,
     );
 
-    expect(screen.getByText("10,939")).toBeDefined();
+    expect(screen.getByText("11,580")).toBeDefined();
     expect(screen.getByText("4,430")).toBeDefined();
-    expect(screen.getByText("15")).toBeDefined();
-    expect(screen.getByText("864.01 MB")).toBeDefined();
+    expect(screen.getByText("16")).toBeDefined();
+    expect(screen.getByText("906.23 MB")).toBeDefined();
 
     expect(screen.getByText(/7,146/)).toBeDefined();
     expect(screen.getByText(/1,565/)).toBeDefined();
@@ -24,7 +24,7 @@ describe("FontPackageSection & DevelopersSection Components", () => {
     expect(screen.getByText(/971/)).toBeDefined();
 
     const downloadPacksLink = screen.getByRole("link", {
-      name: /Download 15 Packs/i,
+      name: /Download 16 Packs/i,
     });
     expect(downloadPacksLink.getAttribute("href")).toBe(
       "/en/download#font-packs",

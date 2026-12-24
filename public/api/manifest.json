@@ -3,15 +3,15 @@
   "license": "MIT",
   "website": "https://fontivo-app.github.io",
   "desktop": {
-    "version": "1.2.2",
-    "tag": "v1.2.2",
+    "version": "1.2.3",
+    "tag": "v1.2.3",
     "platforms": {
       "windows": {
         "installer": "Fontivo-Setup.exe",
-        "sizeBytes": 5251384,
-        "sizeFormatted": "5.01 MB",
-        "sha256": "bc5609054ded74bf2efdd8f59c5c7cdead7551ebdee83f114e5dc48f7a15fb39",
-        "downloadUrl": "https://github.com/Ahmedfahmy8308/Fontivo/releases/download/v1.2.2/Fontivo-Setup.exe"
+        "sizeBytes": 5282462,
+        "sizeFormatted": "5.04 MB",
+        "sha256": "70a377944f211d75136d725819830014e2e719698f64db0cb618b9e8904f6d6d",
+        "downloadUrl": "https://github.com/Ahmedfahmy8308/Fontivo/releases/download/v1.2.3/Fontivo-Setup.exe"
       },
       "macos": {
         "method": "install.sh",
@@ -25,11 +25,11 @@
   },
   "fontsLibrary": {
     "repository": "https://github.com/Ahmedfahmy8308/Fontivo-Fonts",
-    "tag": "v1.0.3",
-    "totalFonts": 10939,
+    "tag": "v1.0.4",
+    "totalFonts": 11580,
     "totalFamilies": 4430,
-    "totalPacks": 15,
-    "compressedSizeFormatted": "864.01 MB",
+    "totalPacks": 16,
+    "compressedSizeFormatted": "906.23 MB",
     "scripts": {
       "latin": 7146,
       "urdu": 1565,

@@ -9,19 +9,19 @@ describe("Hero Component", () => {
 
     expect(screen.getByText(/Type\. Design\./i)).toBeDefined();
     expect(screen.getByText(/Deliver Faster\./i)).toBeDefined();
-    expect(screen.getByText("10,939")).toBeDefined();
-    expect(screen.getByText("15 Packs")).toBeDefined();
+    expect(screen.getByText("11,580")).toBeDefined();
+    expect(screen.getByText("16 Packs")).toBeDefined();
     expect(screen.getByText("~38 MB")).toBeDefined();
   });
 
-  it("renders primary download CTA and 10,939 fonts exploration CTA", () => {
+  it("renders primary download CTA and 11,580 fonts exploration CTA", () => {
     render(<Hero />);
 
     const downloadCta = screen.getByRole("link", { name: /Download Desktop/i });
     expect(downloadCta.getAttribute("href")).toBe("/en/download");
 
     const exploreCta = screen.getByRole("link", {
-      name: /Browse 10,939 Fonts/i,
+      name: /Browse 11,580 Fonts/i,
     });
     expect(exploreCta.getAttribute("href")).toBe("/en/download#font-packs");
   });

@@ -11,7 +11,7 @@ import { useTranslation, localePath } from "@/context/LanguageContext";
 export function FontPackageSection() {
   const { t, locale } = useTranslation();
 
-  const totalFontsNum = 10939;
+  const totalFontsNum = 11580;
   const scripts = [
     {
       label: t("fontPackage.scriptLatin", "Latin"),
@@ -36,10 +36,10 @@ export function FontPackageSection() {
   ];
 
   const metrics = [
-    { value: "10,939", label: t("fontPackage.totalLabel") },
+    { value: "11,580", label: t("fontPackage.totalLabel") },
     { value: "4,430", label: t("fontPackage.familiesLabel") },
-    { value: "15", label: t("fontPackage.packsLabel") },
-    { value: "864.01 MB", label: t("fontPackage.sizeLabel") },
+    { value: "16", label: t("fontPackage.packsLabel") },
+    { value: "906.23 MB", label: t("fontPackage.sizeLabel") },
   ];
 
   return (

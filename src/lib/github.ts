@@ -111,7 +111,7 @@ export async function getFontRepoStats(): Promise<FontRepoStats> {
   const fallbackStats: FontRepoStats = {
     repoName: GITHUB_FONTS_REPO,
     totalPacks: fontPackPackages.length,
-    totalFonts: 10939,
+    totalFonts: 11580,
     totalFamilies: 4430,
     packages: fontPackPackages,
     totalDownloads: 0,

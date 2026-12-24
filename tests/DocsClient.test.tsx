@@ -55,7 +55,7 @@ describe("DocsClient Component", () => {
     expect(
       screen.getByText(/Automatic local font syncing for \.PSD/i),
     ).toBeDefined();
-    expect(screen.getByText(/Fontivo-Fonts v1\.0\.3/i)).toBeDefined();
+    expect(screen.getByText(/Fontivo-Fonts v1\.0\.4/i)).toBeDefined();
   });
 
   it("renders localized Arabic quick start steps", () => {

@@ -97,7 +97,7 @@ describe("GitHub API Client & Release Manifest Integration", () => {
     expect(release.version).toBe(FONTIVO_VERSION);
   });
 
-  it("getFontRepoStats() returns all 15 packages with font counts on fallback", async () => {
+  it("getFontRepoStats() returns all 16 packages with font counts on fallback", async () => {
     global.fetch = vi.fn().mockResolvedValue({
       ok: false,
       status: 404,
@@ -105,9 +105,9 @@ describe("GitHub API Client & Release Manifest Integration", () => {
 
     const stats = await getFontRepoStats();
 
-    expect(stats.totalPacks).toBe(15);
-    expect(stats.packages.length).toBe(15);
-    expect(stats.totalFonts).toBe(10939);
+    expect(stats.totalPacks).toBe(16);
+    expect(stats.packages.length).toBe(16);
+    expect(stats.totalFonts).toBe(11580);
     expect(stats.totalFamilies).toBe(4430);
     expect(stats.packages).toEqual(fontPackPackages);
   });
@@ -154,7 +154,7 @@ describe("GitHub API Client & Release Manifest Integration", () => {
     const stats = await getFontRepoStats();
 
     expect(stats.totalDownloads).toBe(500 + 750 + 1200);
-    expect(stats.totalPacks).toBe(15);
+    expect(stats.totalPacks).toBe(16);
   });
 
   it("getLatestRelease({ noStore: true }) extracts Fontivo-Setup.exe and SHA-256 digest cleanly", async () => {

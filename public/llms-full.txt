@@ -10,9 +10,9 @@
 
 ## 1. Executive Summary
 
-**Fontivo** (`v1.2.2`) is a fast, lightweight desktop font manager for **Windows 10/11 (64-bit), macOS, and Linux**, built as a clean, offline-first creative workspace for designers. It is paired with **Fontivo-Fonts (`v1.0.3`)**, an open-source, SHA-256 deduplicated library of **10,939 fonts** spanning **4,430 typographic families** across **Latin, Urdu, Persian, and Arabic** scripts.
+**Fontivo** (`v1.2.3`) is a fast, lightweight desktop font manager for **Windows 10/11 (64-bit), macOS, and Linux**, built as a clean, offline-first creative workspace for designers. It is paired with **Fontivo-Fonts (`v1.0.4`)**, an open-source, SHA-256 deduplicated library of **11,580 fonts** spanning **4,430 typographic families** across **Latin, Urdu, Persian, and Arabic** scripts.
 
-Unlike heavy subscription utilities, Fontivo runs in **~38 MB of memory**, starts in **under 0.35 seconds**, requires a **4.99 MB** Windows installer (`Fontivo-Setup.exe`), keeps your system fonts folder uncluttered, and operates **100% offline with zero telemetry**.
+Unlike heavy subscription utilities, Fontivo runs in **~38 MB of memory**, starts in **under 0.35 seconds**, requires a **5.04 MB** Windows installer (`Fontivo-Setup.exe`), keeps your system fonts folder uncluttered, and operates **100% offline with zero telemetry**.
 
 ---
 
@@ -21,7 +21,7 @@ Unlike heavy subscription utilities, Fontivo runs in **~38 MB of memory**, start
 | Aspect | Specification |
 | :--- | :--- |
 | **Desktop Experience** | Fast native desktop app with clean, responsive UI |
-| **Installer Footprint** | `Fontivo-Setup.exe` — **4.99 MB** (`5,228,037` bytes), SHA-256 verified |
+| **Installer Footprint** | `Fontivo-Setup.exe` — **5.04 MB** (`5,282,462` bytes), SHA-256 verified |
 | **Idle Memory Footprint** | **~38 MB memory** (vs 300–500+ MB in typical heavy font managers) |
 | **Cold Startup Time** | **< 0.35 seconds** |
 | **System Reboot Overhead** | **None** (zero permanent system font clutter) |
@@ -42,20 +42,20 @@ Fontivo solves this with **Instant Session-Based Font Activation**:
 
 ---
 
-## 4. Fontivo-Fonts `v1.0.3` Catalog Breakdown (10,939 Fonts)
+## 4. Fontivo-Fonts `v1.0.4` Catalog Breakdown (11,580 Fonts)
 
-To keep the desktop installer ultra-lightweight (`4.99 MB`), the curated typography archive is distributed independently from the **Fontivo-Fonts** repository (`v1.0.3`):
+To keep the desktop installer ultra-lightweight (`5.04 MB`), the curated typography archive is distributed independently from the **Fontivo-Fonts** repository (`v1.0.4`):
 
-- **Total Unique Fonts:** `10,939` (SHA-256 deduplicated, zero corrupt or duplicate binaries)
+- **Total Unique Fonts:** `11,580` (SHA-256 deduplicated, zero corrupt or duplicate binaries)
 - **Typographic Families:** `4,430`
-- **Distribution Format:** `15` modular, SHA-256 verified ZIP packs
-- **Total Compressed Archive Size:** `864.01 MB`
+- **Distribution Format:** `16` modular, SHA-256 verified ZIP packs
+- **Total Compressed Archive Size:** `906.23 MB`
 - **Script Distribution:**
   - **Latin:** `7,146` fonts (Sans-serif, Serif, Display, Monospace, Variable, Script)
   - **Urdu:** `1,565` fonts (Nastaliq, Naskh, Editorial, Calligraphy)
   - **Persian (Farsi):** `1,257` fonts (Modern UI, Display, Traditional)
   - **Arabic:** `971` fonts (Modern Sans, Kufic, Naskh, Ruq'ah, Diwani, Display)
-- **Release URL:** https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/tag/v1.0.3
+- **Release URL:** https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/tag/v1.0.4
 
 ---
 
@@ -69,7 +69,7 @@ To keep the desktop installer ultra-lightweight (`4.99 MB`), the curated typogra
 | **Instant Session Activation (Zero Bloat)** | **Yes (Instant, Clean)** | Folder-based activation | Temporary load | Database-managed |
 | **Adobe CC Auto-Sync** | **Built-in (Free & Offline)** | Paid tier only | No | Plugin / Paid |
 | **Brand Workspaces & `.ASE` Color Studio** | **Built-in (with WCAG 2.1)** | No | No | No |
-| **Curated Multi-Script Catalog (Arabic/Urdu/Persian/Latin)** | **10,939 SHA-256 verified fonts** | Google Fonts sync only | None included | None included |
+| **Curated Multi-Script Catalog (Arabic/Urdu/Persian/Latin)** | **11,580 SHA-256 verified fonts** | Google Fonts sync only | None included | None included |
 | **Telemetry / Account Required** | **Zero telemetry, no account** | Account / Cloud sync | Offline | License activation |
 | **Cross-Platform (Windows / macOS / Linux)** | **Yes** | Yes | Windows only | Windows only |
 

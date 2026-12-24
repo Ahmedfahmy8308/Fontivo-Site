@@ -9,7 +9,7 @@ describe("BenefitsSection Component", () => {
     render(<BenefitsSection />);
 
     expect(screen.getByText("Instant Font Activation")).toBeDefined();
-    expect(screen.getByText("10,939+ Unified Library")).toBeDefined();
+    expect(screen.getByText("11,580+ Unified Library")).toBeDefined();
     expect(screen.getByText("Adobe CC Auto-Sync")).toBeDefined();
     expect(screen.getByText("Color & .ASE Studio")).toBeDefined();
   });
@@ -30,7 +30,7 @@ describe("BenefitsSection Component", () => {
     );
 
     expect(screen.getByText("تفعيل فوري للخطوط")).toBeDefined();
-    expect(screen.getByText("مكتبة +10,939 خط")).toBeDefined();
+    expect(screen.getByText("مكتبة +11,580 خط")).toBeDefined();
     expect(screen.getByText("مزامنة تلقائية مع Adobe CC")).toBeDefined();
     expect(screen.getByText("استوديو الألوان و.ASE")).toBeDefined();
   });

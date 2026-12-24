@@ -1,13 +1,13 @@
-# Fontivo — Fast Desktop Font Manager & 10,939-Font Library
+# Fontivo — Fast Desktop Font Manager & 11,580-Font Library
 
-> Fontivo is a free, open-source (MIT) Windows, macOS, and Linux desktop font manager designed for speed and creative workflows, paired with the Fontivo-Fonts v1.0.3 curated typography collection.
+> Fontivo is a free, open-source (MIT) Windows, macOS, and Linux desktop font manager designed for speed and creative workflows, paired with the Fontivo-Fonts v1.0.4 curated typography collection.
 
 ## Full Product Reference (GEO / LLM Index)
 - Extended Reference: https://fontivo-app.github.io/llms-full.txt
 
 ## Canonical Releases
-- Desktop Application: v1.2.2 (Windows Setup Installer `Fontivo-Setup.exe`, 5.01 MB; macOS & Linux installer `scripts/install.sh`)
-- Fontivo-Fonts Library: v1.0.3 (10,939 unique SHA-256 deduplicated fonts across 4,430 families in 15 modular ZIP packs, 864.01 MB total)
+- Desktop Application: v1.2.3 (Windows Setup Installer `Fontivo-Setup.exe`, 5.04 MB; macOS & Linux installer `scripts/install.sh`)
+- Fontivo-Fonts Library: v1.0.4 (11,580 unique SHA-256 deduplicated fonts across 4,430 families in 16 modular ZIP packs, 906.23 MB total)
   - Scripts: Latin (7,146), Urdu (1,565), Persian (1,257), Arabic (971)
 
 ## Core Capabilities

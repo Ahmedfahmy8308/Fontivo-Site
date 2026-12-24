@@ -8,8 +8,8 @@ import { FontRepoStats } from "@/lib/github";
 
 const mockFontStats: FontRepoStats = {
   repoName: "Ahmedfahmy8308/Fontivo-Fonts",
-  totalPacks: 15,
-  totalFonts: 10939,
+  totalPacks: 16,
+  totalFonts: 11580,
   totalFamilies: 4430,
   packages: fontPackPackages,
   totalDownloads: 4850,
@@ -25,8 +25,8 @@ describe("DownloadClient Component", () => {
     });
   });
 
-  it("syncs all 15 font packs with exact v1.0.3 manifest totals (10,939 fonts & 905,982,558 bytes)", () => {
-    expect(fontPackPackages.length).toBe(15);
+  it("syncs all 16 font packs with exact v1.0.4 manifest totals (11,580 fonts & 950,250,576 bytes)", () => {
+    expect(fontPackPackages.length).toBe(16);
 
     const totalFonts = fontPackPackages.reduce(
       (sum, p) => sum + p.fontCount,
@@ -37,15 +37,16 @@ describe("DownloadClient Component", () => {
       0,
     );
 
-    expect(totalFonts).toBe(10939);
-    expect(totalBytes).toBe(905982558);
+    expect(totalFonts).toBe(11580);
+    expect(totalBytes).toBe(950250576);
 
     fontPackPackages.forEach((pack, index) => {
       const padded = String(index + 1).padStart(3, "0");
+      const ver = index === 15 ? "v1.0.4" : "v1.0.3";
       expect(pack.id).toBe(`pack-essential-${padded}`);
       expect(pack.filename).toBe(`fontivo-essential-${padded}.zip`);
       expect(pack.downloadUrl).toBe(
-        `https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/download/v1.0.3/fontivo-essential-${padded}.zip`,
+        `https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/download/${ver}/fontivo-essential-${padded}.zip`,
       );
       expect(pack.sha256).toMatch(/^[0-9a-f]{64}$/);
     });
@@ -121,7 +122,7 @@ describe("DownloadClient Component", () => {
     });
   });
 
-  it("filters font packs by script tabs and toggles Show All 15 Packs cleanly", () => {
+  it("filters font packs by script tabs and toggles Show All 16 Packs cleanly", () => {
     const { container } = render(
       <LanguageProvider>
         <DownloadClient release={currentRelease} fontStats={mockFontStats} />
@@ -140,7 +141,7 @@ describe("DownloadClient Component", () => {
 
     fireEvent.click(screen.getByRole("button", { name: /^All Scripts$/i }));
     const toggleBtn = screen.getByRole("button", {
-      name: /Show All 15 Packs/i,
+      name: /Show All 16 Packs/i,
     });
     fireEvent.click(toggleBtn);
     expect(

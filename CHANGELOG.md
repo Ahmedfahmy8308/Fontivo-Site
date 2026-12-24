@@ -5,6 +5,11 @@ All notable changes to **Fontivo-Site** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.3] - 2026-12-24
+
+### Updated
+- Synchronized Desktop Application SSOT (`src/config/version.ts`, `public/api/manifest.json`, `public/llms.txt`, `public/llms-full.txt`, `package.json`, `src/config/releases.ts`) to **Fontivo v1.2.3** (`5,282,462` bytes / `5.04 MB`, verified SHA-256 checksum `70a377944f211d75136d725819830014e2e719698f64db0cb618b9e8904f6d6d`) and **Fontivo-Fonts v1.0.4** (`16` cloud packs, `11,580` total fonts, `906.23 MB` compressed), featuring Cloud Pack #16 (`pack-essential-016`) Essential Designer single-ZIP fast delivery and the Local Private `.ZIP` Font Pack Importer.
+
 ## [1.2.2] - 2026-12-24
 
 ### Updated

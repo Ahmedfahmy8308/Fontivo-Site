@@ -46,10 +46,10 @@ describe("CtaBanner Component", () => {
     });
   });
 
-  it("renders a secondary link to all downloads & 15 font packs", () => {
+  it("renders a secondary link to all downloads & 16 font packs", () => {
     render(<CtaBanner />);
     const link = screen.getByRole("link", {
-      name: /All Downloads & 15 Font Packs/i,
+      name: /All Downloads & 16 Font Packs/i,
     });
     expect(link.getAttribute("href")).toBe("/en/download");
   });
