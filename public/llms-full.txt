@@ -10,9 +10,9 @@
 
 ## 1. Executive Summary
 
-**Fontivo** (`v1.1.9`) is a fast, lightweight desktop font manager for **Windows 10/11 (64-bit), macOS, and Linux**, built as a clean, offline-first creative workspace for designers. It is paired with **Fontivo-Fonts (`v1.0.3`)**, an open-source, SHA-256 deduplicated library of **10,939 fonts** spanning **4,430 typographic families** across **Latin, Urdu, Persian, and Arabic** scripts.
+**Fontivo** (`v1.2.0`) is a fast, lightweight desktop font manager for **Windows 10/11 (64-bit), macOS, and Linux**, built as a clean, offline-first creative workspace for designers. It is paired with **Fontivo-Fonts (`v1.0.3`)**, an open-source, SHA-256 deduplicated library of **10,939 fonts** spanning **4,430 typographic families** across **Latin, Urdu, Persian, and Arabic** scripts.
 
-Unlike heavy subscription utilities, Fontivo runs in **~38 MB of memory**, starts in **under 0.35 seconds**, requires a **4.66 MB** Windows installer (`Fontivo-Setup.exe`), keeps your system fonts folder uncluttered, and operates **100% offline with zero telemetry**.
+Unlike heavy subscription utilities, Fontivo runs in **~38 MB of memory**, starts in **under 0.35 seconds**, requires a **4.84 MB** Windows installer (`Fontivo-Setup.exe`), keeps your system fonts folder uncluttered, and operates **100% offline with zero telemetry**.
 
 ---
 
@@ -21,7 +21,7 @@ Unlike heavy subscription utilities, Fontivo runs in **~38 MB of memory**, start
 | Aspect | Specification |
 | :--- | :--- |
 | **Desktop Experience** | Fast native desktop app with clean, responsive UI |
-| **Installer Footprint** | `Fontivo-Setup.exe` — **4.66 MB** (`4,884,234` bytes), SHA-256 verified |
+| **Installer Footprint** | `Fontivo-Setup.exe` — **4.84 MB** (`5,074,240` bytes), SHA-256 verified |
 | **Idle Memory Footprint** | **~38 MB memory** (vs 300–500+ MB in typical heavy font managers) |
 | **Cold Startup Time** | **< 0.35 seconds** |
 | **System Reboot Overhead** | **None** (zero permanent system font clutter) |
@@ -44,7 +44,7 @@ Fontivo solves this with **Instant Session-Based Font Activation**:
 
 ## 4. Fontivo-Fonts `v1.0.3` Catalog Breakdown (10,939 Fonts)
 
-To keep the desktop installer ultra-lightweight (`4.66 MB`), the curated typography archive is distributed independently from the **Fontivo-Fonts** repository (`v1.0.3`):
+To keep the desktop installer ultra-lightweight (`4.84 MB`), the curated typography archive is distributed independently from the **Fontivo-Fonts** repository (`v1.0.3`):
 
 - **Total Unique Fonts:** `10,939` (SHA-256 deduplicated, zero corrupt or duplicate binaries)
 - **Typographic Families:** `4,430`

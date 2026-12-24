@@ -5,6 +5,11 @@ All notable changes to **Fontivo-Site** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-24
+
+### Updated
+- Synchronized Desktop Application SSOT (`src/config/version.ts`, `public/api/manifest.json`, `public/llms.txt`, `public/llms-full.txt`, `package.json`) to **Fontivo v1.2.0** (`5,074,240` bytes / `4.84 MB`, verified SHA-256 checksum `274e23c4623e2fc06d7f06ec7acd27ac8b28bdc30a3c1c0d647420f56659ed83`) featuring the multi-threaded API server, multi-core Turbo Batch Engine for permanent `C:\Windows\Fonts` installation & uninstall, unified System + User fonts sync, Clean User Fonts tool, and live progress/cancel telemetry.
+
 ## [1.1.9] - 2026-12-23
 
 ### Updated
