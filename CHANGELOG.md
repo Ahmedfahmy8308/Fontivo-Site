@@ -5,6 +5,11 @@ All notable changes to **Fontivo-Site** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-12-24
+
+### Updated
+- Synchronized Desktop Application SSOT (`src/config/version.ts`, `public/api/manifest.json`, `public/llms.txt`, `public/llms-full.txt`, `package.json`, `src/config/releases.ts`) to **Fontivo v1.2.1** (`5,228,037` bytes / `4.99 MB`, verified SHA-256 checksum `55e5a1505713c6a7bf3b7d95940fba83046082953d09b28cf69b00497a9e1392`) featuring Real-Time Multi-GPU DXGI+PDH Telemetry & Engine+WebView2 RAM breakdown, Async Multi-Threaded 5 GB Smart PSD/PSB Adobe Bridge with Native `.lnk` resolution, Essential Designer ~800 Fonts Catalog & 1-Click Installer, and Parallel Cached Storage.
+
 ## [1.2.0] - 2026-12-24
 
 ### Updated

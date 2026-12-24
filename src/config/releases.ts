@@ -375,10 +375,10 @@ export const currentRelease: ReleaseInfo = {
     {
       category: "Desktop App",
       items: [
-        "Ergonomic Workspace Brand Builder with custom font roles synced into Fonts/ and active session, dynamic color palette rows in Create & Edit modals, target deadlines, and RTL-safe layout",
-        "Redesigned brand swatch cards, task due-date countdowns & priorities, 7 one-click brand folder templates, pinned assets, StyleGuide.html launcher, and safe open-file / subfolder delete actions",
-        "Segmented Local & Custom library tabs (Custom, Imported Folders, Cloud Packs, Google Offline) with clickable folder chips and sandboxed folder deletion",
-        "Balanced UpdaterModal status banner and single-line action toolbar with resilient Fontivo-Site manifest fallback",
+        "Real-Time Multi-GPU Telemetry (DXGI + Windows PDH) with per-GPU VRAM & utilization bars, true Rust Engine + WebView2 UI RAM breakdown, and zero-stall 1000ms background sampling",
+        "Async Multi-Threaded 5 GB Smart PSD/PSB Adobe Bridge with O(1) pixel-skipping binary seeker, 2.5s save debounce, and native pure-Rust .lnk recent document resolution",
+        "Essential Designer ~800 Fonts Catalog (139 curated families across 5 categories: UI/UX, Graphic & Branding, Motion & Video, Arabic Essential, Monospace) with 1-click Turbo installer",
+        "Parallel cached Storage Breakdown (/api/system/storage) including Updates & Downloads buckets with instant ?force=true refresh",
         "Instant font activation, automatic Adobe CC font syncing, and .ASE palette export across Windows, macOS, and Linux",
       ],
     },
