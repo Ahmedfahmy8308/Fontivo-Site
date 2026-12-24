@@ -5,6 +5,11 @@ All notable changes to **Fontivo-Site** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.4] - 2026-12-24
+
+### Updated
+- Synchronized Desktop Application SSOT (`src/config/version.ts`, `public/api/manifest.json`, `public/llms.txt`, `public/llms-full.txt`, `package.json`, `src/config/releases.ts`) to **Fontivo v1.2.4** (`5,286,688` bytes / `5.04 MB`, verified SHA-256 checksum `80e4b1928d230a668126d1d82b44c195847237ab7a8a3e56c10256c5497279b7`) fixing self-updater compile-time version sync, Windows `PendingFileRenameOperations` `*1\??\` prefix detection, and isolating manual design scans from Live Open Adobe Documents.
+
 ## [1.2.3] - 2026-12-24
 
 ### Updated

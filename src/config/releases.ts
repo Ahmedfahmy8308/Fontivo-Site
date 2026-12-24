@@ -395,10 +395,10 @@ export const currentRelease: ReleaseInfo = {
     {
       category: "Desktop App",
       items: [
+        "Compile-time self-updater version sync (eliminates false re-update prompts), accurate Windows PendingFileRenameOperations *1 prefix parsing, and clean separation of live Adobe CC open windows from manual PSD scans",
         "Cloud Pack #16 (pack-essential-016) & Single-ZIP Fast Delivery for Essential Designer ~800 with local-first discovery and Google Fonts fallback",
         "Local Private .ZIP Font Pack Importer with Zip-Slip & zip-bomb guards, SHA-256 deduplication, and Library Only or Windows Install modes",
         "139/139 Essential Designer Google Fonts resolution, Adobe Bridge inRam badge purity, and Multi-GPU System Health telemetry",
-        "Instant font activation, automatic Adobe CC font syncing, and .ASE palette export across Windows, macOS, and Linux",
       ],
     },
     {
