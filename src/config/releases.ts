@@ -375,10 +375,10 @@ export const currentRelease: ReleaseInfo = {
     {
       category: "Desktop App",
       items: [
-        "Real-Time Multi-GPU Telemetry (DXGI + Windows PDH) with per-GPU VRAM & utilization bars, true Rust Engine + WebView2 UI RAM breakdown, and zero-stall 1000ms background sampling",
+        "Essential Designer ~800 with 139/139 (100%) Google Fonts resolution, strict local-first recursive discovery across all managed Fontivo folders, 3-step live progress & post-install report, and clean Restore & Manage modal flow",
+        "Adobe Bridge System vs RAM-active badge purity (inRam flag ensures Windows system fonts like Gabriola never misreport as RAM-activated)",
+        "System Health Multi-GPU deduplication (dedicated multi-GPU strip + unclipped Engine/WebView2 RAM chips and explicit Shared VRAM labels)",
         "Async Multi-Threaded 5 GB Smart PSD/PSB Adobe Bridge with O(1) pixel-skipping binary seeker, 2.5s save debounce, and native pure-Rust .lnk recent document resolution",
-        "Essential Designer ~800 Fonts Catalog (139 curated families across 5 categories: UI/UX, Graphic & Branding, Motion & Video, Arabic Essential, Monospace) with 1-click Turbo installer",
-        "Parallel cached Storage Breakdown (/api/system/storage) including Updates & Downloads buckets with instant ?force=true refresh",
         "Instant font activation, automatic Adobe CC font syncing, and .ASE palette export across Windows, macOS, and Linux",
       ],
     },

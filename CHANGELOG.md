@@ -5,6 +5,11 @@ All notable changes to **Fontivo-Site** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.2] - 2026-12-24
+
+### Updated
+- Synchronized Desktop Application SSOT (`src/config/version.ts`, `public/api/manifest.json`, `public/llms.txt`, `public/llms-full.txt`, `package.json`, `src/config/releases.ts`) to **Fontivo v1.2.2** (`5,251,384` bytes / `5.01 MB`, verified SHA-256 checksum `bc5609054ded74bf2efdd8f59c5c7cdead7551ebdee83f114e5dc48f7a15fb39`) featuring 139/139 Essential Designer local-first discovery & Restore & Manage modal flow, Adobe Bridge `inRam` badge purity, `isEssentialCreative` filter parity, and deduplicated Multi-GPU + unclipped Engine/UI RAM in SystemHealthView.
+
 ## [1.2.1] - 2026-12-24
 
 ### Updated

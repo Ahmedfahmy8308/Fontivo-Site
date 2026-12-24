@@ -4,7 +4,7 @@
  * Update this single file when releasing a new Desktop or Fontivo-Fonts version.
  */
 
-export const FONTIVO_VERSION = "1.2.1";
+export const FONTIVO_VERSION = "1.2.2";
 export const FONTIVO_VERSION_TAG = `v${FONTIVO_VERSION}`;
 export const FONTIVO_MAJOR_MINOR = FONTIVO_VERSION.split(".")
   .slice(0, 2)
@@ -25,10 +25,10 @@ export const FONTIVO_FONTS_RELEASE_URL = `https://github.com/${FONTIVO_FONTS_REP
 
 /** Windows Installer Binary */
 export const FONTIVO_INSTALLER_FILENAME = "Fontivo-Setup.exe";
-export const FONTIVO_INSTALLER_SIZE_BYTES = 5228037;
-export const FONTIVO_INSTALLER_SIZE_FORMATTED = "4.99 MB";
+export const FONTIVO_INSTALLER_SIZE_BYTES = 5251384;
+export const FONTIVO_INSTALLER_SIZE_FORMATTED = "5.01 MB";
 export const FONTIVO_INSTALLER_SHA256 =
-  "55e5a1505713c6a7bf3b7d95940fba83046082953d09b28cf69b00497a9e1392";
+  "bc5609054ded74bf2efdd8f59c5c7cdead7551ebdee83f114e5dc48f7a15fb39";
 
 export const GITHUB_RELEASES_BASE = `https://github.com/${FONTIVO_GITHUB_REPO}/releases/download/${FONTIVO_VERSION_TAG}`;
 export const GITHUB_LATEST_RELEASE_URL = `https://github.com/${FONTIVO_GITHUB_REPO}/releases/latest`;
