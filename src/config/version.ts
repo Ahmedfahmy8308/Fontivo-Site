@@ -4,12 +4,12 @@
  * Update this single file when releasing a new Desktop or Fontivo-Fonts version.
  */
 
-export const FONTIVO_VERSION = "1.2.4";
+export const FONTIVO_VERSION = "1.2.5";
 export const FONTIVO_VERSION_TAG = `v${FONTIVO_VERSION}`;
 export const FONTIVO_MAJOR_MINOR = FONTIVO_VERSION.split(".")
   .slice(0, 2)
   .join(".");
-export const FONTIVO_RELEASE_DATE = "2026-12-24";
+export const FONTIVO_RELEASE_DATE = "2026-12-25";
 
 export const FONTIVO_GITHUB_REPO = "Ahmedfahmy8308/Fontivo";
 export const FONTIVO_FONTS_REPO = "Ahmedfahmy8308/Fontivo-Fonts";
@@ -25,10 +25,10 @@ export const FONTIVO_FONTS_RELEASE_URL = `https://github.com/${FONTIVO_FONTS_REP
 
 /** Windows Installer Binary */
 export const FONTIVO_INSTALLER_FILENAME = "Fontivo-Setup.exe";
-export const FONTIVO_INSTALLER_SIZE_BYTES = 5286688;
+export const FONTIVO_INSTALLER_SIZE_BYTES = 5283332;
 export const FONTIVO_INSTALLER_SIZE_FORMATTED = "5.04 MB";
 export const FONTIVO_INSTALLER_SHA256 =
-  "80e4b1928d230a668126d1d82b44c195847237ab7a8a3e56c10256c5497279b7";
+  "fd90c47d078fde52719b2346182d7019316571d7b86cc85613a4e483769682ae";
 
 export const GITHUB_RELEASES_BASE = `https://github.com/${FONTIVO_GITHUB_REPO}/releases/download/${FONTIVO_VERSION_TAG}`;
 export const GITHUB_LATEST_RELEASE_URL = `https://github.com/${FONTIVO_GITHUB_REPO}/releases/latest`;

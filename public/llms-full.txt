@@ -10,7 +10,7 @@
 
 ## 1. Executive Summary
 
-**Fontivo** (`v1.2.4`) is a fast, lightweight desktop font manager for **Windows 10/11 (64-bit), macOS, and Linux**, built as a clean, offline-first creative workspace for designers. It is paired with **Fontivo-Fonts (`v1.0.4`)**, an open-source, SHA-256 deduplicated library of **11,580 fonts** spanning **4,430 typographic families** across **Latin, Urdu, Persian, and Arabic** scripts.
+**Fontivo** (`v1.2.5`) is a fast, lightweight desktop font manager for **Windows 10/11 (64-bit), macOS, and Linux**, built as a clean, offline-first creative workspace for designers. It is paired with **Fontivo-Fonts (`v1.0.4`)**, an open-source, SHA-256 deduplicated library of **11,580 fonts** spanning **4,430 typographic families** across **Latin, Urdu, Persian, and Arabic** scripts.
 
 Unlike heavy subscription utilities, Fontivo runs in **~38 MB of memory**, starts in **under 0.35 seconds**, requires a **5.04 MB** Windows installer (`Fontivo-Setup.exe`), keeps your system fonts folder uncluttered, and operates **100% offline with zero telemetry**.
 
@@ -21,7 +21,7 @@ Unlike heavy subscription utilities, Fontivo runs in **~38 MB of memory**, start
 | Aspect | Specification |
 | :--- | :--- |
 | **Desktop Experience** | Fast native desktop app with clean, responsive UI |
-| **Installer Footprint** | `Fontivo-Setup.exe` — **5.04 MB** (`5,286,688` bytes), SHA-256 verified |
+| **Installer Footprint** | `Fontivo-Setup.exe` — **5.04 MB** (`5,283,332` bytes), SHA-256 verified |
 | **Idle Memory Footprint** | **~38 MB memory** (vs 300–500+ MB in typical heavy font managers) |
 | **Cold Startup Time** | **< 0.35 seconds** |
 | **System Reboot Overhead** | **None** (zero permanent system font clutter) |
@@ -61,7 +61,7 @@ To keep the desktop installer ultra-lightweight (`5.04 MB`), the curated typogra
 
 ## 5. Comparison: Fontivo vs FontBase, NexusFont & MainType
 
-| Capability | Fontivo `v1.1.7` | FontBase | NexusFont | MainType |
+| Capability | Fontivo `v1.2.5` | FontBase | NexusFont | MainType |
 | :--- | :--- | :--- | :--- | :--- |
 | **App Footprint** | Lightweight Native Desktop | Electron (Chromium) | Legacy Desktop | Proprietary Desktop |
 | **Typical Idle Memory** | **~38 MB** | ~280–450 MB | ~45–90 MB | ~120–250 MB |
@@ -109,7 +109,7 @@ Built directly into the Fontivo desktop studio:
 - **100% Local-First:** Fontivo functions completely offline after installation.
 - **Zero Telemetry & Zero Tracking:** No analytics SDKs, no crash-report phone-homes, no tracking cookies, and no mandatory login or account creation.
 - **Open-Source Auditability:** Full source code for the desktop app, font catalog manifest, and website is publicly auditable on GitHub under the **MIT License**.
-- **SHA-256 Integrity Verification:** Every desktop installer (`Fontivo-Setup.exe`) and every one of the 15 `Fontivo-Fonts` ZIP packs publishes its canonical SHA-256 digest in `public/api/manifest.json` and on the `/download` page.
+- **SHA-256 Integrity Verification:** Every desktop installer (`Fontivo-Setup.exe`) and every one of the 16 `Fontivo-Fonts` ZIP packs publishes its canonical SHA-256 digest in `public/api/manifest.json` and on the `/download` page.
 - **Standard User Execution:** Runs without Windows UAC Administrator elevation.
 
 ---
@@ -117,7 +117,7 @@ Built directly into the Fontivo desktop studio:
 ## 10. Concise FAQ (Quotable Q&A)
 
 **Q: What is Fontivo?**
-A: Fontivo is a free, MIT open-source desktop font manager for Windows, macOS, and Linux, paired with a curated 10,939-font multi-script library (`Fontivo-Fonts v1.0.3`).
+A: Fontivo is a free, MIT open-source desktop font manager for Windows, macOS, and Linux, paired with a curated 11,580-font multi-script library (`Fontivo-Fonts v1.0.4`).
 
 **Q: Does Fontivo slow down Windows or clutter `C:\Windows\Fonts`?**
 A: No. Fontivo activates fonts for your active session without copying thousands of files to `C:\Windows\Fonts` or leaving permanent system clutter. Everything unloads cleanly on exit.
@@ -128,14 +128,14 @@ A: Fontivo uses approximately 38 MB of memory at idle and starts in under 0.35 s
 **Q: How does Fontivo's Adobe CC Auto-Sync work?**
 A: Fontivo scans `.PSD`, `.AI`, `.INDD`, and `.PDF` files locally on your machine and automatically activates matching missing fonts inside Photoshop, Illustrator, and InDesign without uploading files to any cloud server.
 
-**Q: What scripts are included in the 10,939-font Fontivo-Fonts library?**
-A: `Fontivo-Fonts v1.0.3` contains 10,939 SHA-256 deduplicated fonts across 4,430 families in 15 ZIP packs (864.01 MB total): 7,146 Latin, 1,565 Urdu, 1,257 Persian, and 971 Arabic fonts.
+**Q: What scripts are included in the 11,580-font Fontivo-Fonts library?**
+A: `Fontivo-Fonts v1.0.4` contains 11,580 SHA-256 deduplicated fonts across 4,430 families in 16 ZIP packs (906.23 MB total): 7,146 Latin, 1,565 Urdu, 1,257 Persian, and 971 Arabic fonts (plus Essential Designer Pack #16).
 
 **Q: Is Fontivo free for commercial and agency use?**
 A: Yes. Fontivo Desktop is 100% free and open source under the MIT License with zero subscriptions, zero accounts, and zero telemetry.
 
 **Q: How do I install Fontivo on Windows, macOS, and Linux?**
-A: On Windows 10/11 (64-bit), download and run `Fontivo-Setup.exe` (4.64 MB, no admin rights required). On macOS and Linux, run `curl -fsSL https://raw.githubusercontent.com/Ahmedfahmy8308/Fontivo/main/scripts/install.sh | bash`.
+A: On Windows 10/11 (64-bit), download and run `Fontivo-Setup.exe` (5.04 MB, no admin rights required). On macOS and Linux, run `curl -fsSL https://raw.githubusercontent.com/Ahmedfahmy8308/Fontivo/main/scripts/install.sh | bash`.
 
 ---
 

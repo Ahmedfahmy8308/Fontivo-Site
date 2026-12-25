@@ -3,15 +3,15 @@
   "license": "MIT",
   "website": "https://fontivo-app.github.io",
   "desktop": {
-    "version": "1.2.4",
-    "tag": "v1.2.4",
+    "version": "1.2.5",
+    "tag": "v1.2.5",
     "platforms": {
       "windows": {
         "installer": "Fontivo-Setup.exe",
-        "sizeBytes": 5286688,
+        "sizeBytes": 5283332,
         "sizeFormatted": "5.04 MB",
-        "sha256": "80e4b1928d230a668126d1d82b44c195847237ab7a8a3e56c10256c5497279b7",
-        "downloadUrl": "https://github.com/Ahmedfahmy8308/Fontivo/releases/download/v1.2.4/Fontivo-Setup.exe"
+        "sha256": "fd90c47d078fde52719b2346182d7019316571d7b86cc85613a4e483769682ae",
+        "downloadUrl": "https://github.com/Ahmedfahmy8308/Fontivo/releases/download/v1.2.5/Fontivo-Setup.exe"
       },
       "macos": {
         "method": "install.sh",

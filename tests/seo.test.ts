@@ -8,6 +8,7 @@ import { faqItems } from "@/config/faq";
 import { coreFeatures } from "@/config/features";
 import { currentRelease } from "@/config/releases";
 import {
+  FONTIVO_FONTS_TOTAL,
   FONTIVO_INSTALLER_DOWNLOAD_URL,
   FONTIVO_INSTALLER_SIZE_FORMATTED,
   UNIX_INSTALL_CMD,
@@ -178,7 +179,7 @@ describe("SEO & Structured Data Specifications", () => {
     expect(llmsTxt).not.toContain("ahmedfahmy8308.github.io/Fontivo-Site");
 
     expect(llmsFullTxt).toContain("Instant Session-Based Font Activation");
-    expect(llmsFullTxt).toContain("10,939");
+    expect(llmsFullTxt).toContain(FONTIVO_FONTS_TOTAL);
     expect(llmsFullTxt).toContain("FontBase");
     expect(llmsFullTxt).toContain("NexusFont");
     expect(llmsFullTxt).toContain("MainType");

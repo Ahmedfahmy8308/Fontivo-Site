@@ -5,6 +5,11 @@ All notable changes to **Fontivo-Site** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.5] - 2026-12-25
+
+### Updated
+- Synchronized Desktop Application SSOT (`src/config/version.ts`, `public/api/manifest.json`, `public/llms.txt`, `public/llms-full.txt`, `package.json`, `src/config/releases.ts`) to **Fontivo v1.2.5** (`5,283,332` bytes / `5.04 MB`, verified SHA-256 checksum `fd90c47d078fde52719b2346182d7019316571d7b86cc85613a4e483769682ae`), featuring PR #3 Adobe Bridge fixes (Arabic/Unicode Windows 11 `.lnk` `0xBEEF0004` & `CP_ACP` decoding, Photoshop 2026 multi-tab retention, scoped `/FontSet [ ... ]` Illustrator parsing), strict PostScript parity on port `27715`, and RTL bidi filename isolation.
+
 ## [1.2.4] - 2026-12-24
 
 ### Updated
